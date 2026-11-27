@@ -1,19 +1,35 @@
 import rclpy
+import random
+
 from rclpy.node import Node
 from geometry_msgs.msg import Twist
 from turtlesim.srv import TeleportAbsolute
 from turtlesim.srv import SetPen
 from functools import partial
-import random
+from my_new_interface.srv import SetRandomStrength
+
 
 class CustomTurt(Node):
     def __init__(self,name):
         super().__init__(name)
 
-        self.publisher = self.create_publisher(Twist, "/turtle1/cmd_vel",10)
-        self.create_timer(1, callback=self.callback)
+        self.random_strength = 0.1
 
-    def callback(self):
+        self.publisher = self.create_publisher(Twist, "/turtle1/cmd_vel",10)
+        self.create_timer(1, callback=self.callback_timer)
+
+        self.service = self.create_service(
+            SetRandomStrength,
+            f'{name}/set_random_strength',
+            self.callback_set_random_strength
+        )
+
+
+    def callback_set_random_strength(self, request, response):
+        self.random_strength = request.random_strength
+        return response
+
+    def callback_timer(self):
         message = Twist()
         message.linear.x = 1.0
         message.linear.y = 1.0
@@ -23,7 +39,7 @@ class CustomTurt(Node):
         message.angular.z = 1.0
         self.publisher.publish(message)
 
-        if random.random()<0.1:
+        if random.random()<self.random_strength:
             x= random.uniform(0,10)
             y= random.uniform(0,10)
             theta= random.uniform(0,10)
