@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<robot name="my_puma_test" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:property name="hight" value="0.5" />
+    
+
+    <link name="base_link">
+        <visual>
+            <geometry>
+                <cylinder length="${hight}" radius="0.43"/>
+            </geometry>
+        <origin xyz="0 0 0.05"/>
+        </visual>
+    </link>
+
+    <joint name="base_to_stand" type="fixed">
+        <origin xyz="0 0 0.1"/>
+        <parent link="base_link"/>
+        <child link="stand_link"/>
+    </joint>
+
+    <link name="stand_link">
+        <visual>
+        <geometry>
+            <cylinder length="0.7" radius="0.15" />
+        </geometry>
+        <origin xyz="0 0 0.35"/>
+        </visual>
+    </link>
+
+    <joint name="waist_joint_1" type="revolute">
+        <axis xyz="0 0 1"/>
+        <origin rpy="0 1.57 0" xyz="-0.05 0 0.85"/>        
+        <limit effort="1000.0" lower="-3.14" upper="3.14" velocity="0.5"/>      
+        <parent link="stand_link"/>
+        <child link="link_1"/>
+    </joint>
+
+    <link name="link_1">
+        <visual>
+        <geometry>
+            <cylinder length="0.5" radius="0.15" />
+        </geometry>
+        <origin rpy ="0 0 0" xyz="0 0 0"/>
+        </visual>
+    </link>
+
+
+
+
+    <joint name="shoulder_joint_2" type="revolute">
+        <axis xyz="0 0 1"/>
+        <origin rpy="0 0 0" xyz="0 0.6 -0.35"/>        
+        <limit effort="1000.0" lower="-3.14" upper="3.14" velocity="0.5"/>      
+        <parent link="link_1"/>
+        <child link="link_2"/>
+    </joint>
+
+    <link name="link_2">
+        <visual>
+        <geometry>
+            <box size="0.4 1.2 0.2" />
+        </geometry>
+        <origin rpy ="0 0 0" xyz="0 0 0"/>
+        </visual>
+    </link>
+
+
+
+</robot>
