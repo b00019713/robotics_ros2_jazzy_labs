@@ -1,0 +1,1 @@
+/home/alex/ros2_ws/src/build/my_new_interface/rosidl_generator_cpp/my_new_interface/srv/set_random_strength.hpp

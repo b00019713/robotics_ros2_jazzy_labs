@@ -1,0 +1,11 @@
+{
+  "package_name": "my_new_interface",
+  "output_dir": "/home/alex/ros2_ws/src/build/my_new_interface/rosidl_generator_type_description/my_new_interface",
+  "idl_tuples": [
+    "/home/alex/ros2_ws/src/build/my_new_interface/rosidl_adapter/my_new_interface:srv/SetRandomStrength.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

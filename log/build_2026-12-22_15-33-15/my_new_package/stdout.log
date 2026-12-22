@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating my_new_package.egg-info
+writing my_new_package.egg-info/PKG-INFO
+writing dependency_links to my_new_package.egg-info/dependency_links.txt
+writing entry points to my_new_package.egg-info/entry_points.txt
+writing requirements to my_new_package.egg-info/requires.txt
+writing top-level names to my_new_package.egg-info/top_level.txt
+writing manifest file 'my_new_package.egg-info/SOURCES.txt'
+reading manifest file 'my_new_package.egg-info/SOURCES.txt'
+writing manifest file 'my_new_package.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/alex/ros2_ws/src/install/my_new_package/lib/python3.12/site-packages/my-new-package.egg-link (link to .)
+Installing example_move_turt script to /home/alex/ros2_ws/src/install/my_new_package/lib/my_new_package
+Installing example_node_executable script to /home/alex/ros2_ws/src/install/my_new_package/lib/my_new_package
+Installing example_teleport_turt script to /home/alex/ros2_ws/src/install/my_new_package/lib/my_new_package
+
+Installed /home/alex/ros2_ws/src/build/my_new_package
+running symlink_data
+creating /home/alex/ros2_ws/src/install/my_new_package/share/ament_index
+creating /home/alex/ros2_ws/src/install/my_new_package/share/ament_index/resource_index
+creating /home/alex/ros2_ws/src/install/my_new_package/share/ament_index/resource_index/packages
+symbolically linking /home/alex/ros2_ws/src/build/my_new_package/resource/my_new_package -> /home/alex/ros2_ws/src/install/my_new_package/share/ament_index/resource_index/packages
+symbolically linking /home/alex/ros2_ws/src/build/my_new_package/package.xml -> /home/alex/ros2_ws/src/install/my_new_package/share/my_new_package

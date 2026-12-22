@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "my_new_interface__rs",
+		"source" : "/home/alex/ros2_ws/src/build/my_new_interface/my_new_interface__rs"
+	}
+}

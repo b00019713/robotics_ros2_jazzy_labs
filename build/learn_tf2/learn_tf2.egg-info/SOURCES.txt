@@ -1,0 +1,12 @@
+package.xml
+setup.cfg
+setup.py
+learn_tf2/Static_tf.py
+learn_tf2/__init__.py
+learn_tf2.egg-info/PKG-INFO
+learn_tf2.egg-info/SOURCES.txt
+learn_tf2.egg-info/dependency_links.txt
+learn_tf2.egg-info/requires.txt
+learn_tf2.egg-info/top_level.txt
+learn_tf2.egg-info/zip-safe
+resource/learn_tf2

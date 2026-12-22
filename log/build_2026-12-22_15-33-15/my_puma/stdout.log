@@ -1,0 +1,32 @@
+running develop
+running egg_info
+creating my_puma.egg-info
+writing my_puma.egg-info/PKG-INFO
+writing dependency_links to my_puma.egg-info/dependency_links.txt
+writing entry points to my_puma.egg-info/entry_points.txt
+writing requirements to my_puma.egg-info/requires.txt
+writing top-level names to my_puma.egg-info/top_level.txt
+writing manifest file 'my_puma.egg-info/SOURCES.txt'
+reading manifest file 'my_puma.egg-info/SOURCES.txt'
+writing manifest file 'my_puma.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/alex/ros2_ws/src/install/my_puma/lib/python3.12/site-packages/my-puma.egg-link (link to .)
+Installing my_puma_DK script to /home/alex/ros2_ws/src/install/my_puma/lib/my_puma
+Installing my_puma_DK_compare script to /home/alex/ros2_ws/src/install/my_puma/lib/my_puma
+
+Installed /home/alex/ros2_ws/src/build/my_puma
+running symlink_data
+creating /home/alex/ros2_ws/src/install/my_puma/share/ament_index
+creating /home/alex/ros2_ws/src/install/my_puma/share/ament_index/resource_index
+creating /home/alex/ros2_ws/src/install/my_puma/share/ament_index/resource_index/packages
+symbolically linking /home/alex/ros2_ws/src/build/my_puma/resource/my_puma -> /home/alex/ros2_ws/src/install/my_puma/share/ament_index/resource_index/packages
+symbolically linking /home/alex/ros2_ws/src/build/my_puma/package.xml -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma
+creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch
+symbolically linking /home/alex/ros2_ws/src/build/my_puma/launch/compDK.launch.py -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch
+symbolically linking /home/alex/ros2_ws/src/build/my_puma/launch/display.launch.py -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch
+symbolically linking /home/alex/ros2_ws/src/build/my_puma/launch/driveDK.launch.py -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch
+creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/urdf
+symbolically linking /home/alex/ros2_ws/src/build/my_puma/urdf/my_puma.urdf.xacro -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/urdf
+creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/config
+creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/rviz
+symbolically linking /home/alex/ros2_ws/src/build/my_puma/rviz/my_puma_rviz.rviz -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/rviz

@@ -31,7 +31,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'my_puma_DK = my_puma.my_puma_DK_node:main'
+            'my_puma_DK = my_puma.my_puma_DK_node:main',
+            'my_puma_DK_compare = my_puma.my_puma_DK_compare:main'
         ],
     },
 )

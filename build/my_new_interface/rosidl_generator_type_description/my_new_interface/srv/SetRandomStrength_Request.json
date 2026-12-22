@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "my_new_interface/srv/SetRandomStrength_Request",
+      "fields": [
+        {
+          "name": "random_strength",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "my_new_interface/srv/SetRandomStrength_Request",
+      "hash_string": "RIHS01_ae90fd3c1f8a51ee5b01b343253454940ead1e31b957c9c4bd0b71feeb0590b6"
+    }
+  ]
+}

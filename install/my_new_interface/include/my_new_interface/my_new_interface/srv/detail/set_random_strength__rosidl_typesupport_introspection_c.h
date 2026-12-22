@@ -1,0 +1,1 @@
+/home/alex/ros2_ws/src/build/my_new_interface/rosidl_typesupport_introspection_c/my_new_interface/srv/detail/set_random_strength__rosidl_typesupport_introspection_c.h

@@ -1,0 +1,535 @@
+[0.000000] (-) TimerEvent: {}
+[0.001053] (learn_tf2) JobQueued: {'identifier': 'learn_tf2', 'dependencies': OrderedDict()}
+[0.001141] (my_new_interface) JobQueued: {'identifier': 'my_new_interface', 'dependencies': OrderedDict()}
+[0.001201] (my_puma) JobQueued: {'identifier': 'my_puma', 'dependencies': OrderedDict()}
+[0.001259] (my_new_package) JobQueued: {'identifier': 'my_new_package', 'dependencies': OrderedDict({'my_new_interface': '/home/alex/ros2_ws/src/install/my_new_interface'})}
+[0.001321] (my_new_interface) JobStarted: {'identifier': 'my_new_interface'}
+[0.014459] (learn_tf2) JobStarted: {'identifier': 'learn_tf2'}
+[0.025122] (my_new_interface) JobProgress: {'identifier': 'my_new_interface', 'progress': 'cmake'}
+[0.026126] (my_new_interface) Command: {'cmd': ['/usr/bin/cmake', '/home/alex/ros2_ws/src/Lab_2_ROS_introduction/my_new_interface', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/alex/ros2_ws/src/install/my_new_interface'], 'cwd': '/home/alex/ros2_ws/src/build/my_new_interface', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'alex', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/alex/ros2_ws/install/my_new_interface/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/alex', 'OLDPWD': '/home/alex/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/alex/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'alex', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'alex', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/RoboticsLabs:@/tmp/.ICE-unix/2273,unix/RoboticsLabs:/tmp/.ICE-unix/2273', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/044dc28c_6502_4602_ae40_4ef694a0b4f8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.UQNN03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.123', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/alex/ros2_ws/install/my_puma:/home/alex/ros2_ws/install/my_new_package:/home/alex/ros2_ws/install/my_new_interface:/home/alex/ros2_ws/install/learn_tf2:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/alex/ros2_ws/src/build/my_new_interface', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/alex/ros2_ws/build/my_puma:/home/alex/ros2_ws/install/my_puma/lib/python3.12/site-packages:/home/alex/ros2_ws/build/my_new_package:/home/alex/ros2_ws/install/my_new_package/lib/python3.12/site-packages:/home/alex/ros2_ws/install/my_new_interface/lib/python3.12/site-packages:/home/alex/ros2_ws/build/learn_tf2:/home/alex/ros2_ws/install/learn_tf2/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/alex/ros2_ws/install/my_new_interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/alex/ros2_ws/install/my_puma:/home/alex/ros2_ws/install/my_new_package:/home/alex/ros2_ws/install/learn_tf2:/opt/ros/jazzy'}), 'shell': False}
+[0.099217] (-) TimerEvent: {}
+[0.200023] (-) TimerEvent: {}
+[0.204234] (my_new_interface) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.302048] (-) TimerEvent: {}
+[0.402558] (-) TimerEvent: {}
+[0.413462] (my_new_interface) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.482267] (my_new_interface) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.502720] (-) TimerEvent: {}
+[0.604171] (-) TimerEvent: {}
+[0.706037] (-) TimerEvent: {}
+[0.807025] (-) TimerEvent: {}
+[0.907412] (-) TimerEvent: {}
+[1.009277] (-) TimerEvent: {}
+[1.019064] (my_new_interface) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.057264] (my_new_interface) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.060052] (my_new_interface) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.061230] (my_new_interface) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.116056] (-) TimerEvent: {}
+[1.145056] (my_new_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.217049] (-) TimerEvent: {}
+[1.320034] (-) TimerEvent: {}
+[1.422080] (-) TimerEvent: {}
+[1.522510] (-) TimerEvent: {}
+[1.624036] (-) TimerEvent: {}
+[1.728167] (-) TimerEvent: {}
+[1.829875] (-) TimerEvent: {}
+[1.865089] (my_new_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.890043] (my_new_interface) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.890267] (my_new_interface) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.890390] (my_new_interface) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.933045] (-) TimerEvent: {}
+[1.939308] (my_new_interface) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[2.034018] (-) TimerEvent: {}
+[2.136068] (-) TimerEvent: {}
+[2.240066] (-) TimerEvent: {}
+[2.343040] (-) TimerEvent: {}
+[2.443895] (-) TimerEvent: {}
+[2.548095] (-) TimerEvent: {}
+[2.648505] (-) TimerEvent: {}
+[2.750099] (my_new_interface) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[2.750326] (-) TimerEvent: {}
+[2.851725] (-) TimerEvent: {}
+[2.950862] (my_new_interface) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[2.952330] (-) TimerEvent: {}
+[3.053030] (-) TimerEvent: {}
+[3.154153] (-) TimerEvent: {}
+[3.255663] (-) TimerEvent: {}
+[3.269008] (my_new_interface) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[3.325259] (my_new_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.358035] (-) TimerEvent: {}
+[3.446315] (learn_tf2) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/alex/ros2_ws/src/build/learn_tf2/build', '--no-deps', 'symlink_data'], 'cwd': '/home/alex/ros2_ws/src/build/learn_tf2', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'alex', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/alex/ros2_ws/install/my_new_interface/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/alex', 'OLDPWD': '/home/alex/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/alex/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'alex', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'alex', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/RoboticsLabs:@/tmp/.ICE-unix/2273,unix/RoboticsLabs:/tmp/.ICE-unix/2273', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/044dc28c_6502_4602_ae40_4ef694a0b4f8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.UQNN03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.123', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/alex/ros2_ws/install/my_puma:/home/alex/ros2_ws/install/my_new_package:/home/alex/ros2_ws/install/my_new_interface:/home/alex/ros2_ws/install/learn_tf2:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/alex/ros2_ws/src/build/learn_tf2', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/alex/ros2_ws/src/build/learn_tf2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alex/ros2_ws/src/install/learn_tf2/lib/python3.12/site-packages:/home/alex/ros2_ws/build/my_puma:/home/alex/ros2_ws/install/my_puma/lib/python3.12/site-packages:/home/alex/ros2_ws/build/my_new_package:/home/alex/ros2_ws/install/my_new_package/lib/python3.12/site-packages:/home/alex/ros2_ws/install/my_new_interface/lib/python3.12/site-packages:/home/alex/ros2_ws/build/learn_tf2:/home/alex/ros2_ws/install/learn_tf2/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/alex/ros2_ws/install/my_new_interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[3.458184] (-) TimerEvent: {}
+[3.559201] (-) TimerEvent: {}
+[3.582155] (my_new_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.659376] (-) TimerEvent: {}
+[3.760994] (-) TimerEvent: {}
+[3.819704] (my_new_interface) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[3.863070] (-) TimerEvent: {}
+[3.963464] (-) TimerEvent: {}
+[4.067659] (-) TimerEvent: {}
+[4.168291] (-) TimerEvent: {}
+[4.223894] (learn_tf2) StdoutLine: {'line': b'running develop\n'}
+[4.274312] (-) TimerEvent: {}
+[4.374673] (-) TimerEvent: {}
+[4.479030] (-) TimerEvent: {}
+[4.580668] (-) TimerEvent: {}
+[4.682164] (-) TimerEvent: {}
+[4.783610] (-) TimerEvent: {}
+[4.886033] (-) TimerEvent: {}
+[4.990118] (-) TimerEvent: {}
+[5.090533] (learn_tf2) StdoutLine: {'line': b'running egg_info\n'}
+[5.090750] (-) TimerEvent: {}
+[5.091962] (learn_tf2) StdoutLine: {'line': b'creating learn_tf2.egg-info\n'}
+[5.194121] (-) TimerEvent: {}
+[5.206018] (learn_tf2) StdoutLine: {'line': b'writing learn_tf2.egg-info/PKG-INFO\n'}
+[5.206253] (learn_tf2) StdoutLine: {'line': b'writing dependency_links to learn_tf2.egg-info/dependency_links.txt\n'}
+[5.214028] (learn_tf2) StdoutLine: {'line': b'writing requirements to learn_tf2.egg-info/requires.txt\n'}
+[5.214270] (learn_tf2) StdoutLine: {'line': b'writing top-level names to learn_tf2.egg-info/top_level.txt\n'}
+[5.214404] (learn_tf2) StdoutLine: {'line': b"writing manifest file 'learn_tf2.egg-info/SOURCES.txt'\n"}
+[5.278014] (learn_tf2) StdoutLine: {'line': b"reading manifest file 'learn_tf2.egg-info/SOURCES.txt'\n"}
+[5.282305] (learn_tf2) StdoutLine: {'line': b"writing manifest file 'learn_tf2.egg-info/SOURCES.txt'\n"}
+[5.294380] (-) TimerEvent: {}
+[5.336725] (learn_tf2) StdoutLine: {'line': b'running build_ext\n'}
+[5.338071] (learn_tf2) StdoutLine: {'line': b'Creating /home/alex/ros2_ws/src/install/learn_tf2/lib/python3.12/site-packages/learn-tf2.egg-link (link to .)\n'}
+[5.343014] (learn_tf2) StdoutLine: {'line': b'\n'}
+[5.343233] (learn_tf2) StdoutLine: {'line': b'Installed /home/alex/ros2_ws/src/build/learn_tf2\n'}
+[5.343359] (learn_tf2) StdoutLine: {'line': b'running symlink_data\n'}
+[5.344993] (learn_tf2) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/learn_tf2/share/ament_index\n'}
+[5.345533] (learn_tf2) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/learn_tf2/share/ament_index/resource_index\n'}
+[5.345660] (learn_tf2) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/learn_tf2/share/ament_index/resource_index/packages\n'}
+[5.345783] (learn_tf2) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/learn_tf2/resource/learn_tf2 -> /home/alex/ros2_ws/src/install/learn_tf2/share/ament_index/resource_index/packages\n'}
+[5.350036] (learn_tf2) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/learn_tf2/package.xml -> /home/alex/ros2_ws/src/install/learn_tf2/share/learn_tf2\n'}
+[5.395655] (-) TimerEvent: {}
+[5.428879] (learn_tf2) CommandEnded: {'returncode': 0}
+[5.445885] (learn_tf2) JobEnded: {'identifier': 'learn_tf2', 'rc': 0}
+[5.451361] (my_puma) JobStarted: {'identifier': 'my_puma'}
+[5.495797] (-) TimerEvent: {}
+[5.596292] (-) TimerEvent: {}
+[5.696687] (-) TimerEvent: {}
+[5.798027] (-) TimerEvent: {}
+[5.900872] (-) TimerEvent: {}
+[6.003153] (-) TimerEvent: {}
+[6.063641] (my_new_interface) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[6.103309] (-) TimerEvent: {}
+[6.208026] (-) TimerEvent: {}
+[6.308401] (-) TimerEvent: {}
+[6.410061] (-) TimerEvent: {}
+[6.510465] (-) TimerEvent: {}
+[6.611886] (-) TimerEvent: {}
+[6.713328] (-) TimerEvent: {}
+[6.814781] (-) TimerEvent: {}
+[6.917182] (-) TimerEvent: {}
+[7.018661] (-) TimerEvent: {}
+[7.051088] (my_new_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.118837] (-) TimerEvent: {}
+[7.220193] (-) TimerEvent: {}
+[7.322176] (-) TimerEvent: {}
+[7.388119] (my_puma) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/alex/ros2_ws/src/build/my_puma/build', '--no-deps', 'symlink_data'], 'cwd': '/home/alex/ros2_ws/src/build/my_puma', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'alex', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/alex/ros2_ws/install/my_new_interface/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/alex', 'OLDPWD': '/home/alex/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/alex/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'alex', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'alex', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/RoboticsLabs:@/tmp/.ICE-unix/2273,unix/RoboticsLabs:/tmp/.ICE-unix/2273', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/044dc28c_6502_4602_ae40_4ef694a0b4f8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.UQNN03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.123', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/alex/ros2_ws/install/my_puma:/home/alex/ros2_ws/install/my_new_package:/home/alex/ros2_ws/install/my_new_interface:/home/alex/ros2_ws/install/learn_tf2:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/alex/ros2_ws/src/build/my_puma', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/alex/ros2_ws/src/build/my_puma/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alex/ros2_ws/src/install/my_puma/lib/python3.12/site-packages:/home/alex/ros2_ws/build/my_puma:/home/alex/ros2_ws/install/my_puma/lib/python3.12/site-packages:/home/alex/ros2_ws/build/my_new_package:/home/alex/ros2_ws/install/my_new_package/lib/python3.12/site-packages:/home/alex/ros2_ws/install/my_new_interface/lib/python3.12/site-packages:/home/alex/ros2_ws/build/learn_tf2:/home/alex/ros2_ws/install/learn_tf2/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/alex/ros2_ws/install/my_new_interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[7.423036] (-) TimerEvent: {}
+[7.523413] (-) TimerEvent: {}
+[7.626893] (-) TimerEvent: {}
+[7.727601] (-) TimerEvent: {}
+[7.829234] (-) TimerEvent: {}
+[7.929627] (-) TimerEvent: {}
+[8.030836] (-) TimerEvent: {}
+[8.116026] (my_puma) StdoutLine: {'line': b'running develop\n'}
+[8.131025] (-) TimerEvent: {}
+[8.237033] (-) TimerEvent: {}
+[8.337438] (-) TimerEvent: {}
+[8.440033] (-) TimerEvent: {}
+[8.541500] (-) TimerEvent: {}
+[8.586406] (my_new_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[8.639029] (my_new_interface) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[8.641660] (-) TimerEvent: {}
+[8.743681] (-) TimerEvent: {}
+[8.849037] (-) TimerEvent: {}
+[8.937060] (my_puma) StdoutLine: {'line': b'running egg_info\n'}
+[8.938269] (my_puma) StdoutLine: {'line': b'creating my_puma.egg-info\n'}
+[8.950677] (-) TimerEvent: {}
+[9.022610] (my_puma) StdoutLine: {'line': b'writing my_puma.egg-info/PKG-INFO\n'}
+[9.023053] (my_puma) StdoutLine: {'line': b'writing dependency_links to my_puma.egg-info/dependency_links.txt\n'}
+[9.023977] (my_puma) StdoutLine: {'line': b'writing entry points to my_puma.egg-info/entry_points.txt\n'}
+[9.025742] (my_puma) StdoutLine: {'line': b'writing requirements to my_puma.egg-info/requires.txt\n'}
+[9.027260] (my_puma) StdoutLine: {'line': b'writing top-level names to my_puma.egg-info/top_level.txt\n'}
+[9.030050] (my_puma) StdoutLine: {'line': b"writing manifest file 'my_puma.egg-info/SOURCES.txt'\n"}
+[9.050832] (-) TimerEvent: {}
+[9.099031] (my_puma) StdoutLine: {'line': b"reading manifest file 'my_puma.egg-info/SOURCES.txt'\n"}
+[9.099847] (my_puma) StdoutLine: {'line': b"writing manifest file 'my_puma.egg-info/SOURCES.txt'\n"}
+[9.101534] (my_new_interface) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[9.126181] (my_puma) StdoutLine: {'line': b'running build_ext\n'}
+[9.126554] (my_puma) StdoutLine: {'line': b'Creating /home/alex/ros2_ws/src/install/my_puma/lib/python3.12/site-packages/my-puma.egg-link (link to .)\n'}
+[9.126685] (my_puma) StdoutLine: {'line': b'Installing my_puma_DK script to /home/alex/ros2_ws/src/install/my_puma/lib/my_puma\n'}
+[9.127873] (my_puma) StdoutLine: {'line': b'Installing my_puma_DK_compare script to /home/alex/ros2_ws/src/install/my_puma/lib/my_puma\n'}
+[9.128158] (my_puma) StdoutLine: {'line': b'\n'}
+[9.128281] (my_puma) StdoutLine: {'line': b'Installed /home/alex/ros2_ws/src/build/my_puma\n'}
+[9.128403] (my_puma) StdoutLine: {'line': b'running symlink_data\n'}
+[9.128523] (my_puma) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_puma/share/ament_index\n'}
+[9.129914] (my_puma) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_puma/share/ament_index/resource_index\n'}
+[9.131160] (my_puma) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_puma/share/ament_index/resource_index/packages\n'}
+[9.131283] (my_puma) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/my_puma/resource/my_puma -> /home/alex/ros2_ws/src/install/my_puma/share/ament_index/resource_index/packages\n'}
+[9.131411] (my_puma) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/my_puma/package.xml -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma\n'}
+[9.131533] (my_puma) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch\n'}
+[9.131652] (my_puma) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/my_puma/launch/compDK.launch.py -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch\n'}
+[9.131771] (my_puma) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/my_puma/launch/display.launch.py -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch\n'}
+[9.131890] (my_puma) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/my_puma/launch/driveDK.launch.py -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch\n'}
+[9.132059] (my_puma) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/urdf\n'}
+[9.134033] (my_puma) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/my_puma/urdf/my_puma.urdf.xacro -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/urdf\n'}
+[9.134226] (my_puma) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/config\n'}
+[9.134350] (my_puma) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/rviz\n'}
+[9.134570] (my_puma) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/my_puma/rviz/my_puma_rviz.rviz -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/rviz\n'}
+[9.151195] (-) TimerEvent: {}
+[9.154793] (my_puma) CommandEnded: {'returncode': 0}
+[9.171230] (my_puma) JobEnded: {'identifier': 'my_puma', 'rc': 0}
+[9.251358] (-) TimerEvent: {}
+[9.353185] (-) TimerEvent: {}
+[9.453550] (-) TimerEvent: {}
+[9.554949] (-) TimerEvent: {}
+[9.655792] (-) TimerEvent: {}
+[9.762109] (-) TimerEvent: {}
+[9.863723] (-) TimerEvent: {}
+[9.971215] (-) TimerEvent: {}
+[10.076444] (-) TimerEvent: {}
+[10.179275] (-) TimerEvent: {}
+[10.258040] (my_new_interface) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[10.279472] (-) TimerEvent: {}
+[10.383351] (-) TimerEvent: {}
+[10.483761] (-) TimerEvent: {}
+[10.521118] (my_new_interface) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[10.574126] (my_new_interface) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[10.583946] (-) TimerEvent: {}
+[10.685583] (-) TimerEvent: {}
+[10.756994] (my_new_interface) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[10.763309] (my_new_interface) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[10.773556] (my_new_interface) StdoutLine: {'line': b'-- Configuring done (10.7s)\n'}
+[10.785767] (-) TimerEvent: {}
+[10.838273] (my_new_interface) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[10.851495] (my_new_interface) StdoutLine: {'line': b'-- Build files have been written to: /home/alex/ros2_ws/src/build/my_new_interface\n'}
+[10.866117] (my_new_interface) CommandEnded: {'returncode': 0}
+[10.866959] (my_new_interface) JobProgress: {'identifier': 'my_new_interface', 'progress': 'build'}
+[10.867891] (my_new_interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/alex/ros2_ws/src/build/my_new_interface', '--', '-j2', '-l2'], 'cwd': '/home/alex/ros2_ws/src/build/my_new_interface', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'alex', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/alex/ros2_ws/install/my_new_interface/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/alex', 'OLDPWD': '/home/alex/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/alex/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'alex', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'alex', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/RoboticsLabs:@/tmp/.ICE-unix/2273,unix/RoboticsLabs:/tmp/.ICE-unix/2273', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/044dc28c_6502_4602_ae40_4ef694a0b4f8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.UQNN03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.123', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/alex/ros2_ws/install/my_puma:/home/alex/ros2_ws/install/my_new_package:/home/alex/ros2_ws/install/my_new_interface:/home/alex/ros2_ws/install/learn_tf2:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/alex/ros2_ws/src/build/my_new_interface', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/alex/ros2_ws/build/my_puma:/home/alex/ros2_ws/install/my_puma/lib/python3.12/site-packages:/home/alex/ros2_ws/build/my_new_package:/home/alex/ros2_ws/install/my_new_package/lib/python3.12/site-packages:/home/alex/ros2_ws/install/my_new_interface/lib/python3.12/site-packages:/home/alex/ros2_ws/build/learn_tf2:/home/alex/ros2_ws/install/learn_tf2/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/alex/ros2_ws/install/my_new_interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/alex/ros2_ws/install/my_puma:/home/alex/ros2_ws/install/my_new_package:/home/alex/ros2_ws/install/learn_tf2:/opt/ros/jazzy'}), 'shell': False}
+[10.886010] (-) TimerEvent: {}
+[10.991083] (-) TimerEvent: {}
+[11.000989] (my_new_interface) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[11.063342] (my_new_interface) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[11.091347] (-) TimerEvent: {}
+[11.192915] (-) TimerEvent: {}
+[11.293308] (-) TimerEvent: {}
+[11.344095] (my_new_interface) StdoutLine: {'line': b'[  5%] Built target my_new_interface__rosidl_generator_type_description\n'}
+[11.393483] (-) TimerEvent: {}
+[11.407677] (my_new_interface) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_symlink_my_new_interface\n'}
+[11.430417] (my_new_interface) StdoutLine: {'line': b'[  5%] Built target my_new_interface__rs\n'}
+[11.454117] (my_new_interface) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[11.486028] (my_new_interface) StdoutLine: {'line': b'[ 11%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[11.495035] (-) TimerEvent: {}
+[11.595418] (-) TimerEvent: {}
+[11.698135] (-) TimerEvent: {}
+[11.798525] (-) TimerEvent: {}
+[11.898917] (-) TimerEvent: {}
+[11.968020] (my_new_interface) StdoutLine: {'line': b'[ 11%] Built target my_new_interface__cpp\n'}
+[12.000048] (-) TimerEvent: {}
+[12.100455] (-) TimerEvent: {}
+[12.121554] (my_new_interface) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/my_new_interface__rosidl_generator_c.dir/rosidl_generator_c/my_new_interface/srv/detail/set_random_strength__description.c.o\x1b[0m\n'}
+[12.201847] (-) TimerEvent: {}
+[12.298095] (my_new_interface) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/my_new_interface__rosidl_generator_c.dir/rosidl_generator_c/my_new_interface/srv/detail/set_random_strength__functions.c.o\x1b[0m\n'}
+[12.302033] (-) TimerEvent: {}
+[12.328099] (my_new_interface) StdoutLine: {'line': b'running egg_info\n'}
+[12.328716] (my_new_interface) StdoutLine: {'line': b'creating my_new_interface.egg-info\n'}
+[12.353270] (my_new_interface) StdoutLine: {'line': b'writing my_new_interface.egg-info/PKG-INFO\n'}
+[12.353497] (my_new_interface) StdoutLine: {'line': b'writing dependency_links to my_new_interface.egg-info/dependency_links.txt\n'}
+[12.353653] (my_new_interface) StdoutLine: {'line': b'writing top-level names to my_new_interface.egg-info/top_level.txt\n'}
+[12.354250] (my_new_interface) StdoutLine: {'line': b"writing manifest file 'my_new_interface.egg-info/SOURCES.txt'\n"}
+[12.402187] (-) TimerEvent: {}
+[12.420027] (my_new_interface) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/my_new_interface__rosidl_generator_c.dir/rosidl_generator_c/my_new_interface/srv/detail/set_random_strength__type_support.c.o\x1b[0m\n'}
+[12.443702] (my_new_interface) StdoutLine: {'line': b"reading manifest file 'my_new_interface.egg-info/SOURCES.txt'\n"}
+[12.445751] (my_new_interface) StdoutLine: {'line': b"writing manifest file 'my_new_interface.egg-info/SOURCES.txt'\n"}
+[12.502374] (-) TimerEvent: {}
+[12.521032] (my_new_interface) StdoutLine: {'line': b'[ 20%] Built target ament_cmake_python_build_my_new_interface_egg\n'}
+[12.528272] (my_new_interface) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library libmy_new_interface__rosidl_generator_c.so\x1b[0m\n'}
+[12.603703] (-) TimerEvent: {}
+[12.618789] (my_new_interface) StdoutLine: {'line': b'[ 22%] Built target my_new_interface__rosidl_generator_c\n'}
+[12.641688] (my_new_interface) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[12.643156] (my_new_interface) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[12.703869] (-) TimerEvent: {}
+[12.807353] (-) TimerEvent: {}
+[12.905538] (my_new_interface) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/my_new_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_new_interface/srv/set_random_strength__type_support.cpp.o\x1b[0m\n'}
+[12.907601] (-) TimerEvent: {}
+[13.008073] (-) TimerEvent: {}
+[13.049778] (my_new_interface) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/my_new_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_new_interface/srv/detail/set_random_strength__type_support_c.cpp.o\x1b[0m\n'}
+[13.108283] (-) TimerEvent: {}
+[13.212514] (-) TimerEvent: {}
+[13.312955] (-) TimerEvent: {}
+[13.413391] (-) TimerEvent: {}
+[13.498179] (my_new_interface) StdoutLine: {'line': b'[ 37%] \x1b[32m\x1b[1mLinking CXX shared library libmy_new_interface__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[13.513554] (-) TimerEvent: {}
+[13.614198] (-) TimerEvent: {}
+[13.645027] (my_new_interface) StdoutLine: {'line': b'[ 37%] Built target my_new_interface__rosidl_typesupport_cpp\n'}
+[13.675204] (my_new_interface) StdoutLine: {'line': b'[ 40%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[13.714383] (-) TimerEvent: {}
+[13.816255] (-) TimerEvent: {}
+[13.866714] (my_new_interface) StdoutLine: {'line': b'[ 42%] \x1b[32m\x1b[1mLinking CXX shared library libmy_new_interface__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[13.916487] (-) TimerEvent: {}
+[13.967826] (my_new_interface) StdoutLine: {'line': b'[ 42%] Built target my_new_interface__rosidl_typesupport_fastrtps_c\n'}
+[13.972151] (my_new_interface) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/my_new_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_new_interface/srv/detail/set_random_strength__type_support.c.o\x1b[0m\n'}
+[14.000115] (my_new_interface) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[14.016637] (-) TimerEvent: {}
+[14.117049] (-) TimerEvent: {}
+[14.148461] (my_new_interface) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking C shared library libmy_new_interface__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[14.217210] (-) TimerEvent: {}
+[14.228280] (my_new_interface) StdoutLine: {'line': b'[ 51%] Built target my_new_interface__rosidl_typesupport_introspection_c\n'}
+[14.252375] (my_new_interface) StdoutLine: {'line': b'[ 54%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[14.279897] (my_new_interface) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/my_new_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_new_interface/srv/set_random_strength__type_support.cpp.o\x1b[0m\n'}
+[14.317369] (-) TimerEvent: {}
+[14.368638] (my_new_interface) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX shared library libmy_new_interface__rosidl_typesupport_c.so\x1b[0m\n'}
+[14.417540] (-) TimerEvent: {}
+[14.465754] (my_new_interface) StdoutLine: {'line': b'[ 60%] Built target my_new_interface__rosidl_typesupport_c\n'}
+[14.487884] (my_new_interface) StdoutLine: {'line': b'[ 62%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[14.518049] (-) TimerEvent: {}
+[14.565211] (my_new_interface) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/my_new_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_new_interface/srv/detail/dds_fastrtps/set_random_strength__type_support.cpp.o\x1b[0m\n'}
+[14.619360] (-) TimerEvent: {}
+[14.719769] (-) TimerEvent: {}
+[14.821983] (-) TimerEvent: {}
+[14.836089] (my_new_interface) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/my_new_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_new_interface/srv/detail/set_random_strength__type_support.cpp.o\x1b[0m\n'}
+[14.923057] (-) TimerEvent: {}
+[15.023480] (-) TimerEvent: {}
+[15.124456] (-) TimerEvent: {}
+[15.227274] (-) TimerEvent: {}
+[15.327585] (my_new_interface) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libmy_new_interface__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[15.327831] (-) TimerEvent: {}
+[15.430192] (-) TimerEvent: {}
+[15.464035] (my_new_interface) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libmy_new_interface__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[15.512743] (my_new_interface) StdoutLine: {'line': b'[ 74%] Built target my_new_interface__rosidl_typesupport_introspection_cpp\n'}
+[15.531031] (-) TimerEvent: {}
+[15.632628] (-) TimerEvent: {}
+[15.643235] (my_new_interface) StdoutLine: {'line': b'[ 74%] Built target my_new_interface__rosidl_typesupport_fastrtps_cpp\n'}
+[15.697733] (my_new_interface) StdoutLine: {'line': b'[ 74%] Built target my_new_interface\n'}
+[15.732815] (-) TimerEvent: {}
+[15.747693] (my_new_interface) StdoutLine: {'line': b'[ 77%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[15.833129] (-) TimerEvent: {}
+[15.933613] (-) TimerEvent: {}
+[16.034043] (-) TimerEvent: {}
+[16.081520] (my_new_interface) StdoutLine: {'line': b'[ 77%] Built target my_new_interface__py\n'}
+[16.128306] (my_new_interface) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/my_new_interface__rosidl_generator_py.dir/rosidl_generator_py/my_new_interface/srv/_set_random_strength_s.c.o\x1b[0m\n'}
+[16.134357] (-) TimerEvent: {}
+[16.234777] (-) TimerEvent: {}
+[16.336082] (-) TimerEvent: {}
+[16.436843] (-) TimerEvent: {}
+[16.448199] (my_new_interface) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library libmy_new_interface__rosidl_generator_py.so\x1b[0m\n'}
+[16.537037] (-) TimerEvent: {}
+[16.542234] (my_new_interface) StdoutLine: {'line': b'[ 82%] Built target my_new_interface__rosidl_generator_py\n'}
+[16.628603] (my_new_interface) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/my_new_interface_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/my_new_interface/_my_new_interface_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[16.634606] (my_new_interface) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/my_new_interface_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/my_new_interface/_my_new_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[16.639033] (-) TimerEvent: {}
+[16.739398] (-) TimerEvent: {}
+[16.841001] (-) TimerEvent: {}
+[16.895684] (my_new_interface) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/my_new_interface/my_new_interface_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[16.901048] (my_new_interface) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/my_new_interface/my_new_interface_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[16.941165] (-) TimerEvent: {}
+[17.008331] (my_new_interface) StdoutLine: {'line': b'[ 94%] Built target my_new_interface_s__rosidl_typesupport_introspection_c\n'}
+[17.024405] (my_new_interface) StdoutLine: {'line': b'[ 94%] Built target my_new_interface_s__rosidl_typesupport_fastrtps_c\n'}
+[17.041337] (-) TimerEvent: {}
+[17.069611] (my_new_interface) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/my_new_interface_s__rosidl_typesupport_c.dir/rosidl_generator_py/my_new_interface/_my_new_interface_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[17.141507] (-) TimerEvent: {}
+[17.241892] (-) TimerEvent: {}
+[17.249601] (my_new_interface) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/my_new_interface/my_new_interface_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[17.322828] (my_new_interface) StdoutLine: {'line': b'[100%] Built target my_new_interface_s__rosidl_typesupport_c\n'}
+[17.342179] (-) TimerEvent: {}
+[17.346977] (my_new_interface) CommandEnded: {'returncode': 0}
+[17.351169] (my_new_interface) JobProgress: {'identifier': 'my_new_interface', 'progress': 'install'}
+[17.370088] (my_new_interface) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/alex/ros2_ws/src/build/my_new_interface'], 'cwd': '/home/alex/ros2_ws/src/build/my_new_interface', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'alex', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/alex/ros2_ws/install/my_new_interface/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/alex', 'OLDPWD': '/home/alex/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/alex/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'alex', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'alex', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/RoboticsLabs:@/tmp/.ICE-unix/2273,unix/RoboticsLabs:/tmp/.ICE-unix/2273', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/044dc28c_6502_4602_ae40_4ef694a0b4f8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.UQNN03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.123', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/alex/ros2_ws/install/my_puma:/home/alex/ros2_ws/install/my_new_package:/home/alex/ros2_ws/install/my_new_interface:/home/alex/ros2_ws/install/learn_tf2:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/alex/ros2_ws/src/build/my_new_interface', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/alex/ros2_ws/build/my_puma:/home/alex/ros2_ws/install/my_puma/lib/python3.12/site-packages:/home/alex/ros2_ws/build/my_new_package:/home/alex/ros2_ws/install/my_new_package/lib/python3.12/site-packages:/home/alex/ros2_ws/install/my_new_interface/lib/python3.12/site-packages:/home/alex/ros2_ws/build/learn_tf2:/home/alex/ros2_ws/install/learn_tf2/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/alex/ros2_ws/install/my_new_interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/alex/ros2_ws/install/my_puma:/home/alex/ros2_ws/install/my_new_package:/home/alex/ros2_ws/install/learn_tf2:/opt/ros/jazzy'}), 'shell': False}
+[17.389724] (my_new_interface) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.390423] (my_new_interface) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[17.390861] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/ament_index/resource_index/rosidl_interfaces/my_new_interface\n'}
+[17.409286] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/srv/SetRandomStrength.json\n'}
+[17.430080] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/msg/rosidl_generator_c__visibility_control.h\n'}
+[17.442322] (-) TimerEvent: {}
+[17.447357] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__functions.h\n'}
+[17.467576] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__struct.h\n'}
+[17.486097] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__type_support.h\n'}
+[17.503443] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/set_random_strength.h\n'}
+[17.523076] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/environment/library_path.sh\n'}
+[17.540112] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/environment/library_path.dsv\n'}
+[17.542483] (-) TimerEvent: {}
+[17.563089] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[17.581714] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__rosidl_typesupport_fastrtps_c.h\n'}
+[17.601130] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[17.619389] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__rosidl_typesupport_introspection_c.h\n'}
+[17.638800] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[17.642719] (-) TimerEvent: {}
+[17.659853] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__builder.hpp\n'}
+[17.678299] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__struct.hpp\n'}
+[17.699030] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__traits.hpp\n'}
+[17.718177] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__type_support.hpp\n'}
+[17.738699] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/set_random_strength.hpp\n'}
+[17.742894] (-) TimerEvent: {}
+[17.762442] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[17.786027] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.807061] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/include/my_new_interface/my_new_interface/srv/detail/set_random_strength__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.823909] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/environment/pythonpath.sh\n'}
+[17.843062] (-) TimerEvent: {}
+[17.844565] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/environment/pythonpath.dsv\n'}
+[17.871006] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[17.900069] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[17.916713] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[17.936161] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[17.943517] (-) TimerEvent: {}
+[17.957736] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/__init__.py\n'}
+[17.976552] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/_my_new_interface_s.ep.rosidl_typesupport_c.c\n'}
+[17.994183] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/_my_new_interface_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[18.012500] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/_my_new_interface_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[18.032060] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/my_new_interface_s__rosidl_typesupport_c.so\n'}
+[18.044031] (-) TimerEvent: {}
+[18.054599] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/my_new_interface_s__rosidl_typesupport_fastrtps_c.so\n'}
+[18.073393] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/my_new_interface_s__rosidl_typesupport_introspection_c.so\n'}
+[18.091333] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/srv/__init__.py\n'}
+[18.110309] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/srv/_set_random_strength.py\n'}
+[18.128906] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/srv/_set_random_strength_s.c\n'}
+[18.147048] (-) TimerEvent: {}
+[18.159483] (my_new_interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/my_new_interface_s__rosidl_typesupport_fastrtps_c.so\n'}
+[18.160462] (my_new_interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/my_new_interface_s__rosidl_typesupport_introspection_c.so\n'}
+[18.161289] (my_new_interface) StdoutLine: {'line': b'-- Up-to-date symlink: /home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/my_new_interface_s__rosidl_typesupport_c.so\n'}
+[18.164014] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/rust/Cargo.toml\n'}
+[18.181029] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/rust/build.rs\n'}
+[18.199427] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/rust/src/lib.rs\n'}
+[18.218019] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/rust/src/srv.rs\n'}
+[18.236851] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/rust/src/srv/rmw.rs\n'}
+[18.248066] (-) TimerEvent: {}
+[18.258577] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/srv/SetRandomStrength.idl\n'}
+[18.278069] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/srv/SetRandomStrength.srv\n'}
+[18.299054] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/ament_index/resource_index/package_run_dependencies/my_new_interface\n'}
+[18.316139] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/ament_index/resource_index/parent_prefix_path/my_new_interface\n'}
+[18.334107] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/environment/ament_prefix_path.sh\n'}
+[18.349051] (-) TimerEvent: {}
+[18.358554] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/environment/ament_prefix_path.dsv\n'}
+[18.377011] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/environment/path.sh\n'}
+[18.405123] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/environment/path.dsv\n'}
+[18.443150] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/local_setup.bash\n'}
+[18.449745] (-) TimerEvent: {}
+[18.488394] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/local_setup.sh\n'}
+[18.507648] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/local_setup.zsh\n'}
+[18.526316] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/local_setup.dsv\n'}
+[18.546622] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/package.dsv\n'}
+[18.551021] (-) TimerEvent: {}
+[18.569269] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/ament_index/resource_index/packages/my_new_interface\n'}
+[18.587445] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/rosidl_cmake-extras.cmake\n'}
+[18.606850] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[18.627034] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[18.645318] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[18.651172] (-) TimerEvent: {}
+[18.696726] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[18.746038] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[18.752520] (-) TimerEvent: {}
+[18.796561] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[18.838028] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[18.854404] (-) TimerEvent: {}
+[18.888203] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interfaceConfig.cmake\n'}
+[18.932400] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interfaceConfig-version.cmake\n'}
+[18.958218] (-) TimerEvent: {}
+[19.002226] (my_new_interface) StdoutLine: {'line': b'-- Symlinking: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/package.xml\n'}
+[19.045607] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_generator_c.so\n'}
+[19.048755] (my_new_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_generator_c.so" to ""\n'}
+[19.051227] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_fastrtps_c.so\n'}
+[19.055421] (my_new_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[19.059005] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_introspection_c.so\n'}
+[19.059192] (-) TimerEvent: {}
+[19.060110] (my_new_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_introspection_c.so" to ""\n'}
+[19.062694] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_c.so\n'}
+[19.069663] (my_new_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_c.so" to ""\n'}
+[19.070797] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_fastrtps_cpp.so\n'}
+[19.074004] (my_new_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[19.074853] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_introspection_cpp.so\n'}
+[19.080098] (my_new_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[19.083243] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_cpp.so\n'}
+[19.089687] (my_new_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_typesupport_cpp.so" to ""\n'}
+[19.159672] (-) TimerEvent: {}
+[19.264034] (-) TimerEvent: {}
+[19.308021] (my_new_interface) StdoutLine: {'line': b"Listing '/home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface'...\n"}
+[19.308258] (my_new_interface) StdoutLine: {'line': b"Compiling '/home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/__init__.py'...\n"}
+[19.308384] (my_new_interface) StdoutLine: {'line': b"Listing '/home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/srv'...\n"}
+[19.308504] (my_new_interface) StdoutLine: {'line': b"Compiling '/home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/srv/__init__.py'...\n"}
+[19.308623] (my_new_interface) StdoutLine: {'line': b"Compiling '/home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages/my_new_interface/srv/_set_random_strength.py'...\n"}
+[19.316600] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_generator_py.so\n'}
+[19.319960] (my_new_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/alex/ros2_ws/src/install/my_new_interface/lib/libmy_new_interface__rosidl_generator_py.so" to ""\n'}
+[19.320146] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/export_my_new_interface__rosidl_generator_cExport.cmake\n'}
+[19.320526] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/export_my_new_interface__rosidl_generator_cExport-noconfig.cmake\n'}
+[19.322026] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/export_my_new_interface__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[19.326554] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/export_my_new_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[19.326757] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interface__rosidl_typesupport_introspection_cExport.cmake\n'}
+[19.326902] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[19.327131] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interface__rosidl_typesupport_cExport.cmake\n'}
+[19.328605] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interface__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[19.328780] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/export_my_new_interface__rosidl_generator_cppExport.cmake\n'}
+[19.331085] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/export_my_new_interface__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[19.331218] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/export_my_new_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[19.331339] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interface__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[19.331459] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[19.331579] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interface__rosidl_typesupport_cppExport.cmake\n'}
+[19.331699] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/my_new_interface__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[19.331824] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/export_my_new_interface__rosidl_generator_pyExport.cmake\n'}
+[19.331997] (my_new_interface) StdoutLine: {'line': b'-- Installing: /home/alex/ros2_ws/src/install/my_new_interface/share/my_new_interface/cmake/export_my_new_interface__rosidl_generator_pyExport-noconfig.cmake\n'}
+[19.335302] (my_new_interface) CommandEnded: {'returncode': 0}
+[19.364910] (-) TimerEvent: {}
+[19.375574] (my_new_interface) JobEnded: {'identifier': 'my_new_interface', 'rc': 0}
+[19.383011] (my_new_package) JobStarted: {'identifier': 'my_new_package'}
+[19.465150] (-) TimerEvent: {}
+[19.565532] (-) TimerEvent: {}
+[19.669199] (-) TimerEvent: {}
+[19.769610] (-) TimerEvent: {}
+[19.871038] (-) TimerEvent: {}
+[19.972035] (-) TimerEvent: {}
+[20.072832] (-) TimerEvent: {}
+[20.174012] (-) TimerEvent: {}
+[20.274486] (-) TimerEvent: {}
+[20.376221] (-) TimerEvent: {}
+[20.477081] (-) TimerEvent: {}
+[20.577476] (-) TimerEvent: {}
+[20.679908] (-) TimerEvent: {}
+[20.781658] (-) TimerEvent: {}
+[20.883060] (-) TimerEvent: {}
+[20.985184] (-) TimerEvent: {}
+[21.086202] (-) TimerEvent: {}
+[21.187681] (-) TimerEvent: {}
+[21.291237] (-) TimerEvent: {}
+[21.389243] (my_new_package) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/alex/ros2_ws/src/build/my_new_package/build', '--no-deps', 'symlink_data'], 'cwd': '/home/alex/ros2_ws/src/build/my_new_package', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'alex', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/alex/ros2_ws/src/install/my_new_interface/lib:/home/alex/ros2_ws/install/my_new_interface/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/alex', 'OLDPWD': '/home/alex/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/alex/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'alex', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'alex', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/RoboticsLabs:@/tmp/.ICE-unix/2273,unix/RoboticsLabs:/tmp/.ICE-unix/2273', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/044dc28c_6502_4602_ae40_4ef694a0b4f8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.UQNN03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.123', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/alex/ros2_ws/src/install/my_new_interface:/home/alex/ros2_ws/install/my_puma:/home/alex/ros2_ws/install/my_new_package:/home/alex/ros2_ws/install/my_new_interface:/home/alex/ros2_ws/install/learn_tf2:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/alex/ros2_ws/src/build/my_new_package', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/alex/ros2_ws/src/build/my_new_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alex/ros2_ws/src/install/my_new_package/lib/python3.12/site-packages:/home/alex/ros2_ws/src/install/my_new_interface/lib/python3.12/site-packages:/home/alex/ros2_ws/build/my_puma:/home/alex/ros2_ws/install/my_puma/lib/python3.12/site-packages:/home/alex/ros2_ws/build/my_new_package:/home/alex/ros2_ws/install/my_new_package/lib/python3.12/site-packages:/home/alex/ros2_ws/install/my_new_interface/lib/python3.12/site-packages:/home/alex/ros2_ws/build/learn_tf2:/home/alex/ros2_ws/install/learn_tf2/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/alex/ros2_ws/src/install/my_new_interface:/home/alex/ros2_ws/install/my_new_interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[21.391812] (-) TimerEvent: {}
+[21.493019] (-) TimerEvent: {}
+[21.593415] (-) TimerEvent: {}
+[21.694809] (-) TimerEvent: {}
+[21.795243] (-) TimerEvent: {}
+[21.903612] (-) TimerEvent: {}
+[21.956093] (my_new_package) StdoutLine: {'line': b'running develop\n'}
+[22.003775] (-) TimerEvent: {}
+[22.106592] (-) TimerEvent: {}
+[22.207543] (-) TimerEvent: {}
+[22.307932] (-) TimerEvent: {}
+[22.415028] (-) TimerEvent: {}
+[22.465752] (my_new_package) StdoutLine: {'line': b'running egg_info\n'}
+[22.467302] (my_new_package) StdoutLine: {'line': b'creating my_new_package.egg-info\n'}
+[22.515191] (-) TimerEvent: {}
+[22.522399] (my_new_package) StdoutLine: {'line': b'writing my_new_package.egg-info/PKG-INFO\n'}
+[22.526083] (my_new_package) StdoutLine: {'line': b'writing dependency_links to my_new_package.egg-info/dependency_links.txt\n'}
+[22.531309] (my_new_package) StdoutLine: {'line': b'writing entry points to my_new_package.egg-info/entry_points.txt\n'}
+[22.531511] (my_new_package) StdoutLine: {'line': b'writing requirements to my_new_package.egg-info/requires.txt\n'}
+[22.531638] (my_new_package) StdoutLine: {'line': b'writing top-level names to my_new_package.egg-info/top_level.txt\n'}
+[22.533647] (my_new_package) StdoutLine: {'line': b"writing manifest file 'my_new_package.egg-info/SOURCES.txt'\n"}
+[22.620647] (-) TimerEvent: {}
+[22.726044] (-) TimerEvent: {}
+[22.738103] (my_new_package) StdoutLine: {'line': b"reading manifest file 'my_new_package.egg-info/SOURCES.txt'\n"}
+[22.748017] (my_new_package) StdoutLine: {'line': b"writing manifest file 'my_new_package.egg-info/SOURCES.txt'\n"}
+[22.828896] (-) TimerEvent: {}
+[22.849265] (my_new_package) StdoutLine: {'line': b'running build_ext\n'}
+[22.851692] (my_new_package) StdoutLine: {'line': b'Creating /home/alex/ros2_ws/src/install/my_new_package/lib/python3.12/site-packages/my-new-package.egg-link (link to .)\n'}
+[22.855113] (my_new_package) StdoutLine: {'line': b'Installing example_move_turt script to /home/alex/ros2_ws/src/install/my_new_package/lib/my_new_package\n'}
+[22.858220] (my_new_package) StdoutLine: {'line': b'Installing example_node_executable script to /home/alex/ros2_ws/src/install/my_new_package/lib/my_new_package\n'}
+[22.858439] (my_new_package) StdoutLine: {'line': b'Installing example_teleport_turt script to /home/alex/ros2_ws/src/install/my_new_package/lib/my_new_package\n'}
+[22.859755] (my_new_package) StdoutLine: {'line': b'\n'}
+[22.860066] (my_new_package) StdoutLine: {'line': b'Installed /home/alex/ros2_ws/src/build/my_new_package\n'}
+[22.861032] (my_new_package) StdoutLine: {'line': b'running symlink_data\n'}
+[22.861495] (my_new_package) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_new_package/share/ament_index\n'}
+[22.865999] (my_new_package) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_new_package/share/ament_index/resource_index\n'}
+[22.866184] (my_new_package) StdoutLine: {'line': b'creating /home/alex/ros2_ws/src/install/my_new_package/share/ament_index/resource_index/packages\n'}
+[22.866321] (my_new_package) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/my_new_package/resource/my_new_package -> /home/alex/ros2_ws/src/install/my_new_package/share/ament_index/resource_index/packages\n'}
+[22.866447] (my_new_package) StdoutLine: {'line': b'symbolically linking /home/alex/ros2_ws/src/build/my_new_package/package.xml -> /home/alex/ros2_ws/src/install/my_new_package/share/my_new_package\n'}
+[22.929055] (-) TimerEvent: {}
+[22.936411] (my_new_package) CommandEnded: {'returncode': 0}
+[22.948381] (my_new_package) JobEnded: {'identifier': 'my_new_package', 'rc': 0}
+[22.950397] (-) EventReactorShutdown: {}

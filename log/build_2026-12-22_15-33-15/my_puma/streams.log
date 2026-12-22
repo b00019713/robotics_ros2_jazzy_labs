@@ -1,0 +1,34 @@
+[1.937s] Invoking command in '/home/alex/ros2_ws/src/build/my_puma': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alex/ros2_ws/src/build/my_puma/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alex/ros2_ws/src/install/my_puma/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alex/ros2_ws/src/build/my_puma/build --no-deps symlink_data
+[2.665s] running develop
+[3.486s] running egg_info
+[3.487s] creating my_puma.egg-info
+[3.571s] writing my_puma.egg-info/PKG-INFO
+[3.572s] writing dependency_links to my_puma.egg-info/dependency_links.txt
+[3.573s] writing entry points to my_puma.egg-info/entry_points.txt
+[3.574s] writing requirements to my_puma.egg-info/requires.txt
+[3.576s] writing top-level names to my_puma.egg-info/top_level.txt
+[3.579s] writing manifest file 'my_puma.egg-info/SOURCES.txt'
+[3.648s] reading manifest file 'my_puma.egg-info/SOURCES.txt'
+[3.649s] writing manifest file 'my_puma.egg-info/SOURCES.txt'
+[3.675s] running build_ext
+[3.675s] Creating /home/alex/ros2_ws/src/install/my_puma/lib/python3.12/site-packages/my-puma.egg-link (link to .)
+[3.675s] Installing my_puma_DK script to /home/alex/ros2_ws/src/install/my_puma/lib/my_puma
+[3.677s] Installing my_puma_DK_compare script to /home/alex/ros2_ws/src/install/my_puma/lib/my_puma
+[3.677s] 
+[3.677s] Installed /home/alex/ros2_ws/src/build/my_puma
+[3.677s] running symlink_data
+[3.678s] creating /home/alex/ros2_ws/src/install/my_puma/share/ament_index
+[3.680s] creating /home/alex/ros2_ws/src/install/my_puma/share/ament_index/resource_index
+[3.680s] creating /home/alex/ros2_ws/src/install/my_puma/share/ament_index/resource_index/packages
+[3.680s] symbolically linking /home/alex/ros2_ws/src/build/my_puma/resource/my_puma -> /home/alex/ros2_ws/src/install/my_puma/share/ament_index/resource_index/packages
+[3.680s] symbolically linking /home/alex/ros2_ws/src/build/my_puma/package.xml -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma
+[3.680s] creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch
+[3.680s] symbolically linking /home/alex/ros2_ws/src/build/my_puma/launch/compDK.launch.py -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch
+[3.680s] symbolically linking /home/alex/ros2_ws/src/build/my_puma/launch/display.launch.py -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch
+[3.681s] symbolically linking /home/alex/ros2_ws/src/build/my_puma/launch/driveDK.launch.py -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/launch
+[3.681s] creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/urdf
+[3.683s] symbolically linking /home/alex/ros2_ws/src/build/my_puma/urdf/my_puma.urdf.xacro -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/urdf
+[3.683s] creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/config
+[3.683s] creating /home/alex/ros2_ws/src/install/my_puma/share/my_puma/rviz
+[3.683s] symbolically linking /home/alex/ros2_ws/src/build/my_puma/rviz/my_puma_rviz.rviz -> /home/alex/ros2_ws/src/install/my_puma/share/my_puma/rviz
+[3.704s] Invoked command in '/home/alex/ros2_ws/src/build/my_puma' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alex/ros2_ws/src/build/my_puma/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alex/ros2_ws/src/install/my_puma/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alex/ros2_ws/src/build/my_puma/build --no-deps symlink_data

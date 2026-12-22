@@ -1,0 +1,4 @@
+[console_scripts]
+example_move_turt = my_new_package.move_turt:main
+example_node_executable = my_new_package.node_example:main
+example_teleport_turt = my_new_package.teleport_turt:main

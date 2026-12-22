@@ -1,0 +1,1 @@
+/home/alex/ros2_ws/src/build/my_new_interface/rosidl_generator_c/my_new_interface/msg/rosidl_generator_c__visibility_control.h

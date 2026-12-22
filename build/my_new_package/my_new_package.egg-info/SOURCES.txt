@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+my_new_package/__init__.py
+my_new_package/move_turt.py
+my_new_package/node_example.py
+my_new_package/teleport_turt.py
+my_new_package.egg-info/PKG-INFO
+my_new_package.egg-info/SOURCES.txt
+my_new_package.egg-info/dependency_links.txt
+my_new_package.egg-info/entry_points.txt
+my_new_package.egg-info/requires.txt
+my_new_package.egg-info/top_level.txt
+my_new_package.egg-info/zip-safe
+resource/my_new_package

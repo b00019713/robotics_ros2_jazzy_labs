@@ -1,0 +1,1 @@
+/home/alex/ros2_ws/src/build/my_new_interface/ament_cmake_export_targets/ament_cmake_export_targets-extras.cmake

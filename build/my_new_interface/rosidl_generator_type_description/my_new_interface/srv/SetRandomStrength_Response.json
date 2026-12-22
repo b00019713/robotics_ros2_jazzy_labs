@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "my_new_interface/srv/SetRandomStrength_Response",
+      "fields": [
+        {
+          "name": "structure_needs_at_least_one_member",
+          "type": {
+            "type_id": 3,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "my_new_interface/srv/SetRandomStrength_Response",
+      "hash_string": "RIHS01_2097a0d82f6361dcf9d04a40929750478722cd8491754878c207df25299c6137"
+    }
+  ]
+}

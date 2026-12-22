@@ -1,0 +1,1 @@
+/home/alex/ros2_ws/src/build/my_new_interface/rosidl_generator_rs/my_new_interface/rust/src/srv/rmw.rs

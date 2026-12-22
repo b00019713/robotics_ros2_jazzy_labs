@@ -1,0 +1,6 @@
+setup.py
+my_new_interface/__init__.py
+my_new_interface.egg-info/PKG-INFO
+my_new_interface.egg-info/SOURCES.txt
+my_new_interface.egg-info/dependency_links.txt
+my_new_interface.egg-info/top_level.txt
