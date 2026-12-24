@@ -1,0 +1,133 @@
+<?xml version="1.0"?>
+<robot name="my_puma_test" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+# Puma dimentions
+    <xacro:property name="l1" value="0.95" />
+    <xacro:property name="l2" value="1.2" />
+    <xacro:property name="l3" value="1.2" />
+    <xacro:property name="L"  value="0.4" />
+
+    
+# Visual diamentions
+    <xacro:property name="joint_1_cyl_rad" value="0.15" />
+    <xacro:property name="link_0_stand_rad" value="0.15" />
+    
+
+# Link 0 (Stand) Parameters:
+    <xacro:property name="link_0_flange_hight" value="0.1" />
+    <xacro:property name="link_0_stand_hight" value="${l1-link_0_flange_hight - joint_1_cyl_rad}" />
+    
+    <xacro:property name="link_0_stand_size" value="${[(link_0_stand_hight), link_0_stand_rad]}" />
+
+# Link 1 Parameters:
+    <xacro:property name="link_1_size" value="${[l2, 0.4, 0.2]}" />
+
+# Link 2 Parameters:    
+    <xacro:property name="link_2_size" value="${[l3, 0.3, 0.2]}" />
+
+# Joint 1 (Visualisation) Parameters:    
+    <xacro:property name="joint_1_overhang" value="0.05"/>
+    <xacro:property name="joint_1_cyl_size" value="${ joint_1_overhang + link_0_stand_size[1] + L + link_2_size[2]/2 , joint_1_cyl_rad}" />
+
+
+    
+
+
+    <link name="link_0_base_link">
+        <visual>
+            <geometry>
+                <cylinder length="${link_0_flange_hight}" radius="0.4"/>
+            </geometry>
+        <origin rpy = "0 0 0" xyz="0 0 ${link_0_flange_hight/2}"/>
+        </visual>
+    </link>
+
+    <joint name="base_to_stand" type="fixed">
+        <parent link="link_0_base_link"/>
+        <child link="link_0_stand_link"/>
+        
+        <origin xyz="0 0 ${link_0_flange_hight + link_0_stand_size[0]/2}"/>
+    </joint>
+
+    <link name="link_0_stand_link">
+        <visual>
+        <geometry>
+            <cylinder length="${link_0_stand_size[0]}" radius="0.15" />
+        </geometry>
+        <origin xyz="0 0 0"/>
+        </visual>
+    </link>
+
+    <joint name="joint_1_waist" type="revolute">
+        <parent link="link_0_stand_link"/>
+        <child link="joint_1_cyl"/>
+
+        <origin rpy="0 0 0" xyz="0 ${joint_1_cyl_size[0]/2-joint_1_overhang-link_0_stand_rad} ${link_0_stand_size[0] / 2 + joint_1_cyl_size[1]}"/>                
+        <axis xyz="0 0 1"/>
+
+        <limit effort="1000.0" lower="-3.14" upper="3.14" velocity="0.5"/>      
+    </joint>
+
+    <link name="joint_1_cyl">
+        <visual>
+        <geometry>
+            <cylinder length="${joint_1_cyl_size[0]}" radius="${joint_1_cyl_size[1]}" />
+        </geometry>
+        <origin rpy ="0 ${pi/2} ${pi/2}" xyz="0 0 0"/>
+        </visual>
+    </link>
+
+
+
+ 
+    <joint name="joint_2_shoulder" type="revolute">
+        <parent link="joint_1_cyl"/>
+        <child link="link_1"/>
+
+        <origin rpy="-${pi/2} 0 0" xyz="0 ${(joint_1_cyl_size[0]+link_1_size[2])/2} 0"/>                
+        <axis xyz="0 0 1"/>
+
+        <limit effort="1000.0" lower="-3.14" upper="3.14" velocity="0.5"/>      
+    </joint>
+
+    <link name="link_1">
+        <visual>
+        <geometry>
+            <box size="${link_1_size[0]} ${link_1_size[1]} ${link_1_size[2]}" />
+        </geometry>
+        <origin rpy ="0 0 0" xyz="${link_1_size[0]/2} 0 0"/>
+        </visual>
+    </link>
+
+ 
+    <joint name="joint_3_elbow" type="revolute">
+        <parent link="link_1"/>
+        <child link="link_2"/>
+
+        <origin rpy="0 0 0" xyz="${link_1_size[0]} 0 ${-(link_1_size[2]+link_2_size[2])/2}"/>                
+        <axis xyz="0 0 1"/>
+
+        <limit effort="1000.0" lower="-3.14" upper="3.14" velocity="0.5"/>      
+    </joint>
+
+    <link name="link_2">
+        <visual>
+        <geometry>
+            <box size="${link_2_size[0]} ${link_2_size[1]} ${link_2_size[2]}" />
+        </geometry>
+        <origin rpy ="0 0 0" xyz="${link_2_size[0]/2} 0 0"/>
+        </visual>
+    </link>
+    
+
+    <joint name = "joint_4_end_effector" type = "fixed">
+        <parent link = "link_2"/>
+        <child  link = "link_3_end_effector"/>
+        
+        <origin rpy="${pi/2} 0 ${pi/2}" xyz="${link_2_size[0]} 0 0"/>
+    </joint>
+
+    <link name = "link_3_end_effector">
+ 
+    </link>
+</robot>
